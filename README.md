@@ -41,5 +41,5 @@ Used `digitalWrite()` for motor direction (forward/backward) and `analogWrite()`
 2. Handle more sensor patterns
 
 
-**Date**: Oct 2024  
+**Date**: 23 Oct 2025  
 **By**: KARTIKEY GUPTA  
